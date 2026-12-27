@@ -1,0 +1,4 @@
+PMO Project Plan - Phase 1 (BITS ID: 2023wd86957)
+1. Requirement Gathering
+2. Resource Allocation
+3. Milestone Tracking
